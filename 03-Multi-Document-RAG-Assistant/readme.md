@@ -4,11 +4,20 @@ Upload multiple PDF reports and ask questions in natural language. Answers are g
 
 Sample data: five Microsoft annual reports (FY2021-FY2025), from <https://www.microsoft.com/en-us/investor/annual-reports>.
 
+
 ## Demo
-<!-- Add 2-3 cropped screenshots in a screenshots/ folder, or delete this section. -->
-| Cited answer | Follow-up question | Refusal |
-|---|---|---|
-| ![answer](screenshots/answer.png) | ![follow-up](screenshots/followup.png) | ![refusal](screenshots/refusal.png) |
+
+### 1. Cited answer with source references
+
+![Cited answer](screenshots/cited_answer.png)
+
+### 2. Follow-up question and comparison
+
+![Follow-up comparison](screenshots/followup_comparison.png)
+
+### 3. Unanswerable question and refusal
+
+![Unanswerable question](screenshots/unanswerable_refusal.png)
 
 ## Features
 - Multi-PDF upload with page-level metadata
