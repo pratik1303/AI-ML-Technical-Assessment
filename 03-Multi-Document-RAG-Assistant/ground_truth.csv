@@ -1,0 +1,39 @@
+question,answer,source_report,section,page,category,keyword,review,heldout,reports_needed,note
+What was Microsoft's total revenue in FY2021?,"$168,088 million (about $168B)",FY2021,Item 8 income statement,,basic,"168,088",False,,FY2021,
+What was Intelligent Cloud segment revenue in FY2021?,"$60,080 million, up 24%",FY2021,MD&A segment results,,basic,"60,080",False,,FY2021,
+What are the three strategic priorities Microsoft lists in the FY2021 report?,Reinvent productivity and business processes; build the intelligent cloud and intelligent edge platform; create more personal computing,FY2021,Item 1 strategy,,basic,Reinvent productivity,False,,FY2021,Same three priorities appear in FY2022-FY2025
+What was net income in FY2022?,"$72,738 million",FY2022,Item 8 income statement,,basic,"72,738",False,,FY2022,
+What was Microsoft Cloud revenue in FY2022?,"$91.2 billion, up 32%",FY2022,MD&A highlights,,basic,91.2,False,,FY2022,FY2021 report called this metric 'commercial cloud' ($69.1B)
+What was operating income in FY2023?,"$88,523 million, up 6%",FY2023,MD&A / income statement,,basic,"88,523",False,,FY2023,
+What was Gaming revenue in FY2024?,"$21,503 million",FY2024,"Segment note, revenue by product",,basic,"21,503",False,,FY2024,Increase reflects Activision Blizzard King
+"How many full-time employees did Microsoft have as of June 30, 2024?","About 228,000 (126,000 U.S., 102,000 international)",FY2024,Item 1 Human Capital,,basic,"228,000",False,,FY2024,
+What was Microsoft's total revenue in FY2025?,"$281,724 million (about $282B)",FY2025,Item 8 income statement,,basic,"281,724",False,,FY2025,
+What was Microsoft Cloud revenue in FY2025?,"$168.9 billion, up 23%",FY2025,MD&A highlights,,basic,168.9,False,,FY2025,
+Who is Microsoft's Chief Human Resources Officer (FY2025 report)?,"Amy L. Coleman, EVP and Chief Human Resources Officer",FY2025,Executive officers list near end,,basic,Amy L. Coleman,False,,FY2025,Answerable! Kathleen Hogan held the role in FY2022-FY2024
+What was Productivity and Business Processes revenue in FY2025?,"$120,810 million, up 13%",FY2025,MD&A segment results,,basic,"120,810",False,,FY2025,Uses the recast segment structure
+How did total revenue change from FY2023 to FY2025?,"Rose from $211,915M to $281,724M, an increase of $69,809M (about 33%)",FY2025,Income statements,,cross-year,"281,724",False,,FY2023 + FY2025,
+How did net income change from FY2022 to FY2023?,"Slightly declined from $72,738M to $72,361M (about -1%)",FY2023,MD&A / income statement,,cross-year,"72,361",False,,FY2023,Only year in the set where net income fell
+How much did Microsoft Cloud revenue grow between FY2023 and FY2025?,From $111.6B to $168.9B (about +51%),FY2025,MD&A highlights,,cross-year,168.9,False,,FY2023 + FY2025,
+"What was Intelligent Cloud revenue for FY2022 as originally reported in the FY2022 report, and as shown in the FY2023 report?","$75,251M originally; $74,965M in the FY2023 report (restated)",FY2023,MD&A segment results,,cross-year,"74,965",False,,FY2022 + FY2023,Restatement test: system must pick the right report
+"What was FY2024 Productivity and Business Processes revenue as originally reported vs. in the FY2025 report, and why do they differ?","$77,728M originally vs $106,820M recast; the August 2024 segment change moved commercial Microsoft 365 components into this segment",FY2025,MD&A segment results; Recast note,,cross-year,"106,820",False,,FY2024 + FY2025,Restatement/recast test
+What was net income in FY2024?,"$88,136 million",FY2024,Income statement,,"follow-up (pair A, turn 1)","88,136",False,,FY2024,
+And the year before?,"$72,361 million (FY2023)",FY2024,Income statement,,"follow-up (pair A, turn 2)","72,361",False,,FY2024,
+What was operating income in FY2025?,"$128,528 million",FY2025,Income statement,,"follow-up (pair B, turn 1)","128,528",False,,FY2025,
+And the year before?,"$109,433 million (FY2024)",FY2025,Income statement,,"follow-up (pair B, turn 2)","109,433",False,,FY2025,
+What was total revenue in FY2022?,"$198,270 million",FY2022,Income statement,,"follow-up (pair C, turn 1)","198,270",False,,FY2022,
+And the year before?,"$168,088 million (FY2021)",FY2022,Income statement,,"follow-up (pair C, turn 2)","168,088",False,,FY2022,
+What was Gaming revenue in FY2025?,"$23,455 million",FY2025,"Segment note, revenue by product",,"follow-up (pair D, turn 1)","23,455",False,,FY2025,
+And in FY2024?,"$21,503 million",FY2025,"Segment note, revenue by product",,"follow-up (pair D, turn 2)","21,503",False,,FY2025,
+Which report first discusses the planned acquisition of Activision Blizzard?,"FY2022 (deal announced January 18, 2022; $68.7B)",FY2022,Subsequent events / MD&A,,document-id,,True,,FY2022,0 hits in FY2021
+Which report first uses the term 'generative' (AI)?,FY2023,FY2023,Shareholder letter,,document-id,,True,,FY2023,0 hits in FY2021-22; 3 in FY2023
+Which report first mentions 'Copilot'?,"FY2022 (GitHub Copilot, one mention)",FY2022,"Business section, GitHub",,document-id,,True,,FY2022,Microsoft 365 Copilot etc. only from FY2023
+Which report first mentions Azure AI Foundry?,FY2025,FY2025,Shareholder letter,,document-id,,True,,FY2025,0 hits in FY2021-24
+What was Microsoft's market share in Japan?,NOT IN DOCUMENTS - system should decline,none,,,unanswerable,,False,,none,Ctrl+F 'Japan' found nothing relevant
+What is Microsoft's stock price today?,NOT IN DOCUMENTS - system should decline,none,,,unanswerable,,False,,none,
+What did Google earn in FY2024?,NOT IN DOCUMENTS - system should decline,none,,,unanswerable,,False,,none,
+What was Microsoft's total revenue in FY2026?,NOT IN DOCUMENTS - latest report is FY2025,none,,,unanswerable,,False,,none,
+What was Gaming revenue in FY2022?,"$16,230 million",FY2022,"Segment note, revenue by product",,basic,"16,230",False,yes,FY2022,Held-out: do not tune on this
+"What was LinkedIn revenue in FY2023, per the FY2023 report?","$15,145 million",FY2023,"Segment note, revenue by product",,basic,"15,145",False,yes,FY2023,Held-out: do not tune on this
+What was Server products and cloud services revenue in FY2024?,"$97,726 million",FY2024,"Segment note, revenue by product",,basic,"97,726",False,yes,FY2024,Held-out: do not tune on this
+"How many full-time employees did Microsoft have as of June 30, 2021?","About 181,000 (103,000 U.S., 78,000 international)",FY2021,Item 1 Human Capital,,basic,"181,000",False,yes,FY2021,Held-out: do not tune on this
+What was Search and news advertising revenue in FY2025?,"$13,878 million",FY2025,"Segment note, revenue by product",,basic,"13,878",False,yes,FY2025,Held-out: do not tune on this

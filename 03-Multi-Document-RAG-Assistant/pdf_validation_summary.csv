@@ -1,0 +1,6 @@
+filename,fiscal_year,total_pages,total_characters,average_characters_per_page,empty_pages,low_text_pages,status
+msft_fy2021.pdf,2021,93,290489,3124,0,2,CHECK REQUIRED
+msft_fy2022.pdf,2022,93,289729,3115,3,0,CHECK REQUIRED
+msft_fy2023.pdf,2023,85,287114,3378,2,1,CHECK REQUIRED
+msft_fy2024.pdf,2024,91,285010,3132,2,0,CHECK REQUIRED
+msft_fy2025.pdf,2025,80,243194,3040,2,0,CHECK REQUIRED
